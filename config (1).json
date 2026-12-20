@@ -1,0 +1,10 @@
+{
+  "DESIGN_NAME": "dsp_optimized",
+  "VERILOG_FILES": [
+    "dir::../../rtl/dsp_core.v",
+    "dir::../../rtl/dsp_optimized.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 100,
+  "FP_CORE_UTIL": 35
+}

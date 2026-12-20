@@ -1,0 +1,10 @@
+{
+  "DESIGN_NAME": "dsp_baseline",
+  "VERILOG_FILES": [
+    "dir::../../rtl/dsp_core.v",
+    "dir::../../rtl/dsp_baseline.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 100,
+  "FP_CORE_UTIL": 35
+}

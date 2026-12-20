@@ -1,0 +1,7 @@
+{
+  "valid_configurations": 1536,
+  "sample_comparisons": 75264,
+  "output_comparisons": 16704,
+  "rounding_comparisons": 20099,
+  "status": "PASS (software model only; not RTL)"
+}

@@ -1,0 +1,7 @@
+architecture,workload,clock_period_ns,pvt_corner,cell_area_um2,core_area_um2,setup_wns_ns,hold_wns_ns,setup_tns_ns,hold_tns_ns,drc_count,lvs_status,gate_sim_status,internal_power_W,switching_power_W,leakage_power_W,total_power_W,measurement_time_s,inputs,outputs,energy_per_input_J,energy_per_output_J,report_path,notes
+baseline,general32,100,,,,,,,,,,,,,,,0.0032768,512,512,,,,
+optimized,general32,100,,,,,,,,,,,,,,,0.0032768,512,512,,,,
+baseline,symmetric32,100,,,,,,,,,,,,,,,0.0032768,512,512,,,,
+optimized,symmetric32,100,,,,,,,,,,,,,,,0.0032768,512,512,,,,
+baseline,symmetric32_d4,100,,,,,,,,,,,,,,,0.0032768,512,128,,,,
+optimized,symmetric32_d4,100,,,,,,,,,,,,,,,0.0032768,512,128,,,,

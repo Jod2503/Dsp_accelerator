@@ -1,0 +1,45 @@
+{
+  "functional": {
+    "inputs": 7160,
+    "outputs": 1518,
+    "saturated": 539,
+    "configs": 91,
+    "invalid_configs": 6,
+    "stalls": 1146,
+    "baseline_mac_ops": 130364,
+    "optimized_mac_ops": 17152
+  },
+  "benchmarks": {
+    "general32": {
+      "inputs": 512,
+      "outputs": 512,
+      "saturated": 0,
+      "configs": 0,
+      "invalid_configs": 0,
+      "stalls": 0,
+      "baseline_mac_ops": 16384,
+      "optimized_mac_ops": 16384
+    },
+    "symmetric32": {
+      "inputs": 512,
+      "outputs": 512,
+      "saturated": 0,
+      "configs": 0,
+      "invalid_configs": 0,
+      "stalls": 0,
+      "baseline_mac_ops": 16384,
+      "optimized_mac_ops": 8192
+    },
+    "symmetric32_d4": {
+      "inputs": 512,
+      "outputs": 128,
+      "saturated": 0,
+      "configs": 0,
+      "invalid_configs": 0,
+      "stalls": 0,
+      "baseline_mac_ops": 16384,
+      "optimized_mac_ops": 2048
+    }
+  },
+  "limitations": "Python reference/vector generation only; not RTL simulation, measured power, or timing."
+}

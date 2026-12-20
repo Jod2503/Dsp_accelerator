@@ -1,0 +1,6 @@
+.venv/
+build/
+__pycache__/
+physical/*/runs/
+results/*.vcd
+results/*.log
